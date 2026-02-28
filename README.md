@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍽️ WedCaters – Catering Service Web Application
 
-## Getting Started
+## 📌 Project Overview
+WedCaters is a full-stack web application designed for catering service management.  
+Users can explore services, book events, and manage catering requirements easily.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Tech Stack
+- Frontend: React.js
+- Backend: Node.js / Express.js
+- Database: (Mention if used – MongoDB etc.)
+- Containerization: Docker
+- Deployment: AWS EC2
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🐳 Docker Implementation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project is containerized using Docker.
 
-## Learn More
+### Step 1: Build Docker Image
+docker build -t admantbhuvi/wedcaters:01 .
 
-To learn more about Next.js, take a look at the following resources:
+### Step 2: Run Container
+docker run -d -p 3000:3000 admantbhuvi/wedcaters:01
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The application runs inside a Docker container.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## ☁️ AWS Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The Docker image was pushed to Docker Hub and deployed on an AWS EC2 instance.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Deployment Steps:
+1. Created Docker image locally
+2. Pushed image to Docker Hub
+3. Launched AWS EC2 instance
+4. Pulled image from Docker Hub
+5. Ran container using Docker
+
+AWS Service Used:
+- Amazon EC2
+
+---
+
+## 🌍 Live Application
+http://<your-ec2-public-ip>:3000
+
+---
+
+## 📂 Features
+- User-friendly UI
+- Event booking system
+- Responsive design
+- Cloud deployment using Docker & AWS
+
+---
+
+## 👨‍💻 Author
+Bhuvanesh  
+Cloud & DevOps Enthusiast 🚀
